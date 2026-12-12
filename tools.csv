@@ -1,36 +1,111 @@
 name,category,pricing,url,tagline
-TranslateMatrix,text-writing,Freemium,https://translate.newkwlab.com/,Translate images text documents subtitles 130+ languages
-EmailCheck,marketing,Freemium,https://email.newkwlab.com/,Verify and clean email lists check DMARC
-Page2MD,developer,Freemium,https://binbin7418-dotcom.github.io/agent-catalog/spots/page2md.html,Turn web page into clean Markdown
-Batch Extract,productivity,Freemium,https://sksktools.com/batch-extract/,Extract structured tables from batches of images
-SnapDuo,image,Paid,https://duo.newkwlab.com/,Put two people into one photo
-NewKwLab Tools,productivity,Free,https://sksktools.com/,99 free online tools
-Remove.bg,image,Freemium,https://www.remove.bg/,Remove image backgrounds
-Photopea,image,Freemium,https://www.photopea.com/,Photo editor in browser opens PSD
-Upscayl,image,Free,https://upscayl.org/,Open-source AI image upscaler
-Midjourney,image,Paid,https://www.midjourney.com/,Generate images from text
-Canva,image,Freemium,https://www.canva.com/,Design with templates AI tools
-DeepL,text-writing,Freemium,https://www.deepl.com/,Neural machine translation
-Grammarly,text-writing,Freemium,https://www.grammarly.com/,AI writing assistant
-Perplexity,text-writing,Freemium,https://www.perplexity.ai/,AI answer engine cites sources
-ChatGPT,text-writing,Freemium,https://chatgpt.com/,OpenAI conversational AI
-Claude,text-writing,Freemium,https://claude.ai/,Anthropic AI assistant
-GitHub Copilot,developer,Paid,https://github.com/features/copilot,AI pair programmer
-Cursor,developer,Freemium,https://www.cursor.com/,AI-first code editor
-Replit,developer,Freemium,https://replit.com/,Build deploy apps browser
-Postman,developer,Freemium,https://www.postman.com/,Design test document APIs
-ElevenLabs,audio-video,Freemium,https://elevenlabs.io/,Text-to-speech voice cloning
-Descript,audio-video,Freemium,https://www.descript.com/,Edit audio video by transcript
-Runway,audio-video,Freemium,https://runwayml.com/,AI video generation editing
-Kapwing,audio-video,Freemium,https://www.kapwing.com/,Online video editor subtitles
-Notion,productivity,Freemium,https://www.notion.com/,Docs wikis projects workspace
-Zapier,productivity,Freemium,https://zapier.com/,Connect apps automate workflows
-Otter.ai,productivity,Freemium,https://otter.ai/,Automatic meeting notes
-Ahrefs,marketing,Paid,https://ahrefs.com/,SEO toolkit backlinks keywords
-Semrush,marketing,Paid,https://www.semrush.com/,Marketing platform SEO ads
-Buffer,marketing,Freemium,https://buffer.com/,Schedule social media posts
-TinyPNG,image,Freemium,https://tinypng.com/,Compress PNG JPEG WebP AVIF
-Squoosh,image,Free,https://squoosh.app/,Local image compressor resizer
-Bulk Resize Photos,image,Free,https://bulkresizephotos.com/,Batch-resize photos browser
-Compressor.io,image,Freemium,https://compressor.io/,Compress images online
-weserv images,developer,Free,https://images.weserv.nl/,Free image cache resize proxy
+TranslateMatrix,text-writing,Freemium,https://translate.newkwlab.com/,"Translate images, text, documents and subtitles into 130+ languages, priced per credit."
+EmailCheck,marketing,Freemium,https://email.newkwlab.com/,"Verify and clean email lists, check DMARC and catch disposable addresses before they cost you."
+Page2MD,developer,Freemium,https://binbin7418-dotcom.github.io/agent-catalog/spots/page2md.html,"Turn any web page into clean Markdown for RAG pipelines, notes and documentation."
+Batch Extract,productivity,Freemium,https://sksktools.com/batch-extract/,"Extract structured tables from batches of images and screenshots, with invoice de-duplication."
+SnapDuo,image,Paid,https://duo.newkwlab.com/,"Put two people into one photo with trending templates — Christmas couples, grids and greeting cards."
+NewKwLab Tools,productivity,Free,https://sksktools.com/,"99 free online tools for files, images and text — no sign-up, runs in your browser."
+Remove.bg,image,Freemium,https://www.remove.bg/,Remove image backgrounds automatically in seconds.
+Photopea,image,Freemium,https://www.photopea.com/,A full photo editor that runs in the browser and opens PSD files.
+Upscayl,image,Free,https://upscayl.org/,"Free, open-source AI image upscaler for desktop."
+Midjourney,image,Paid,https://www.midjourney.com/,Generate images from text prompts with a distinctive artistic style.
+Canva,image,Freemium,https://www.canva.com/,"Design anything with drag-and-drop templates, now with AI image and text tools built in."
+DeepL,text-writing,Freemium,https://www.deepl.com/,Neural machine translation known for natural-sounding results in European languages.
+Grammarly,text-writing,Freemium,https://www.grammarly.com/,"AI writing assistant for grammar, tone and clarity across apps."
+Perplexity,text-writing,Freemium,https://www.perplexity.ai/,AI answer engine that cites its sources.
+ChatGPT,text-writing,Freemium,https://chatgpt.com/,"OpenAI's conversational AI for writing, coding, analysis and image work."
+Claude,text-writing,Freemium,https://claude.ai/,"Anthropic's AI assistant, strong at long documents and careful reasoning."
+GitHub Copilot,developer,Paid,https://github.com/features/copilot,AI pair programmer that completes code and answers questions inside your editor.
+Cursor,developer,Freemium,https://www.cursor.com/,An AI-first code editor built around codebase-aware chat and edits.
+Replit,developer,Freemium,https://replit.com/,"Build and deploy apps from the browser, with an AI agent that writes the code."
+Postman,developer,Freemium,https://www.postman.com/,"Design, test and document APIs in one workspace."
+ElevenLabs,audio-video,Freemium,https://elevenlabs.io/,Text-to-speech and voice cloning with unusually natural voices.
+Descript,audio-video,Freemium,https://www.descript.com/,Edit audio and video by editing the transcript.
+Runway,audio-video,Freemium,https://runwayml.com/,"AI video generation and editing, from text-to-video to green screen."
+Kapwing,audio-video,Freemium,https://www.kapwing.com/,"Online video editor with subtitles, resizing and AI tools for social clips."
+Notion,productivity,Freemium,https://www.notion.com/,"Docs, wikis and projects in one workspace, with AI summaries and Q&A."
+Zapier,productivity,Freemium,https://zapier.com/,Connect thousands of apps and automate workflows without code.
+Otter.ai,productivity,Freemium,https://otter.ai/,Automatic meeting notes with speaker-labelled transcripts.
+Ahrefs,marketing,Paid,https://ahrefs.com/,"SEO toolkit for backlink analysis, keyword research and site audits."
+Semrush,marketing,Paid,https://www.semrush.com/,"All-in-one marketing platform for SEO, ads and content research."
+Buffer,marketing,Freemium,https://buffer.com/,Schedule and analyse social media posts across channels.
+TinyPNG,image,Freemium,https://tinypng.com/,"Compress and convert PNG, JPEG, WebP and AVIF images in the browser — up to 20 at a time, no account."
+Squoosh,image,Free,https://squoosh.app/,"Google's local image compressor and resizer — one image at a time, files never leave your device."
+Bulk Resize Photos,image,Free,https://bulkresizephotos.com/,"Batch-resize photos in the browser with no sign-up and no uploading, per the site's own description."
+Compressor.io,image,Freemium,https://compressor.io/,"Compress JPEG, PNG, SVG, GIF and WebP images online, up to 10 MB per file on the free tier."
+weserv images,developer,Free,https://images.weserv.nl/,"Free image cache and resize proxy: transform any public image URL with width, height and fit parameters."
+Leonardo AI,image,Freemium,https://leonardo.ai/,AI image generation with fine-tuned models and canvas editing.
+Ideogram,image,Freemium,https://ideogram.ai/,AI image generator known for readable text inside images.
+Adobe Firefly,image,Freemium,https://firefly.adobe.com/,"Adobe's generative AI for images, vectors and video inside Creative Cloud."
+ComfyUI,image,Free,https://www.comfy.org/,Node-based open-source interface for Stable Diffusion workflows.
+DALL-E,image,Paid,https://openai.com/dall-e-3/,"OpenAI's image model, available inside ChatGPT."
+Google Gemini,text-writing,Freemium,https://gemini.google.com/,Google's AI assistant with deep Workspace and Search integration.
+Jasper,text-writing,Paid,https://www.jasper.ai/,AI marketing copy platform with brand voice controls.
+QuillBot,text-writing,Freemium,https://quillbot.com/,Paraphrasing and grammar tool for rewriting text.
+Copy.ai,text-writing,Freemium,https://www.copy.ai/,AI copywriting and go-to-market workflow automation.
+Writesonic,text-writing,Freemium,https://writesonic.com/,"AI writer for articles, ads and landing pages with SEO tools."
+Windsurf,developer,Freemium,https://windsurf.com/,"AI code editor with agentic flows, by Codeium."
+Supabase,developer,Freemium,https://supabase.com/,"Open-source Firebase alternative: Postgres, auth and storage."
+Vercel,developer,Freemium,https://vercel.com/,Frontend cloud for deploying Next.js and web apps.
+Tabnine,developer,Freemium,https://www.tabnine.com/,AI code completion with privacy-focused deployment options.
+CapCut,audio-video,Freemium,https://www.capcut.com/,"Free video editor from ByteDance, popular for short-form clips."
+HeyGen,audio-video,Paid,https://www.heygen.com/,AI avatar videos with lip-synced dubbing in many languages.
+Synthesia,audio-video,Paid,https://www.synthesia.io/,AI avatar video platform for training and corporate content.
+Murf,audio-video,Freemium,https://murf.ai/,AI voiceover studio with a large stock voice library.
+ClickUp,productivity,Freemium,https://clickup.com/,"All-in-one project management with docs, goals and chat."
+Todoist,productivity,Freemium,https://todoist.com/,Task manager known for natural-language due dates.
+Airtable,productivity,Freemium,https://airtable.com/,Spreadsheet-database hybrid for structured team data.
+n8n,productivity,Freemium,https://n8n.io/,Open-source workflow automation with 400+ integrations.
+Mailchimp,marketing,Freemium,https://mailchimp.com/,Email marketing platform with automation and templates.
+HubSpot,marketing,Freemium,https://www.hubspot.com/,"CRM platform covering marketing, sales and service hubs."
+Hootsuite,marketing,Paid,https://www.hootsuite.com/,Social media scheduling and analytics for teams.
+Figma,image,Freemium,https://www.figma.com/,"Collaborative interface design tool for UI, prototyping and design systems."
+Photoshop,image,Paid,https://www.adobe.com/products/photoshop.html,Adobe's professional photo editing and compositing software.
+Pixlr,image,Freemium,https://pixlr.com/,"Browser photo editor with AI tools, no install needed."
+Freepik,image,Freemium,https://www.freepik.com/,"Stock vectors, photos, PSDs and AI image generation in one library."
+Recraft,image,Freemium,https://www.recraft.ai/,"AI design tool for vector graphics, icons and brand-style illustrations."
+Picsart,image,Freemium,https://picsart.com/,"Mobile-first photo and video editor with effects, stickers and AI tools."
+Stable Diffusion,image,Free,https://stability.ai/,Open image generation models you can run locally or via API.
+Fotor,image,Freemium,https://www.fotor.com/,Online photo editor and design maker with AI enhancement tools.
+Grok,text-writing,Freemium,https://grok.com/,xAI's assistant with real-time X data and image generation.
+Poe,text-writing,Freemium,https://poe.com/,"One subscription to chat with many AI models, plus custom bots."
+LanguageTool,text-writing,Freemium,https://languagetool.org/,"Grammar, spelling and style checker for 30+ languages."
+DeepSeek,text-writing,Free,https://www.deepseek.com/,Chinese AI lab's chat assistant and open-weight reasoning models.
+Google Translate,text-writing,Free,https://translate.google.com/,"Google's free translation for text, documents, images and speech."
+Sudowrite,text-writing,Paid,https://www.sudowrite.com/,AI writing partner built for fiction authors and novelists.
+Rytr,text-writing,Freemium,https://rytr.me/,"Budget AI writing assistant for ads, blogs and product copy."
+Wordtune,text-writing,Freemium,https://www.wordtune.com/,AI rewriting tool that rephrases sentences in different tones.
+GitHub,developer,Freemium,https://github.com/,"The largest code hosting platform, with Actions CI and Copilot."
+GitLab,developer,Freemium,https://gitlab.com/,"DevSecOps platform with repos, CI/CD and security scanning in one."
+Docker,developer,Freemium,https://www.docker.com/,"Container platform for building, shipping and running applications."
+Firebase,developer,Freemium,https://firebase.google.com/,"Google's app backend: auth, Firestore database, hosting and analytics."
+Netlify,developer,Freemium,https://www.netlify.com/,Deploy static sites and Jamstack apps with Git-based workflows.
+WordPress,developer,Freemium,https://wordpress.com/,"Hosted WordPress for blogs and websites, plus the open-source CMS."
+Webflow,developer,Freemium,https://webflow.com/,"Visual website builder that exports clean HTML/CSS, with a built-in CMS."
+Railway,developer,Freemium,https://railway.com/,Deploy apps and databases from GitHub with usage-based pricing.
+MongoDB,developer,Freemium,https://www.mongodb.com/,Document database with the Atlas cloud service and free tier.
+Suno,audio-video,Freemium,https://suno.com/,Generate full songs with vocals from a text prompt.
+VEED,audio-video,Freemium,https://www.veed.io/,Browser video editor with auto subtitles and AI cleanup tools.
+Pictory,audio-video,Paid,https://pictory.ai/,Turn scripts and blog posts into narrated videos with stock footage.
+Udio,audio-video,Freemium,https://www.udio.com/,AI music generator known for realistic vocals and production quality.
+Loom,audio-video,Freemium,https://www.loom.com/,Record screen and camera videos to replace meetings and long messages.
+InVideo,audio-video,Freemium,https://invideo.io/,AI video generator that turns prompts into edited videos with voiceover.
+Riverside,audio-video,Freemium,https://riverside.com/,"Record remote podcasts and interviews in studio quality, locally captured."
+StreamYard,audio-video,Freemium,https://streamyard.com/,"Browser live-streaming studio for guests, overlays and multistreaming."
+Slack,productivity,Freemium,https://slack.com/,"Team messaging with channels, huddles and thousands of integrations."
+Zoom,productivity,Freemium,https://www.zoom.com/,"Video meetings, webinars and team chat used worldwide."
+Trello,productivity,Freemium,https://trello.com/,"Kanban boards with cards, lists and Butler automations."
+Asana,productivity,Freemium,https://asana.com/,"Work management for projects, goals and cross-team workflows."
+Monday,productivity,Freemium,https://monday.com/,"Colorful work OS for projects, CRM and operations boards."
+Linear,productivity,Freemium,https://linear.app/,"Fast, keyboard-first issue tracker built for software teams."
+Calendly,productivity,Freemium,https://calendly.com/,Scheduling links that let others book meetings without email ping-pong.
+Evernote,productivity,Freemium,https://evernote.com/,Long-running note-taking app with web clipper and OCR search.
+Obsidian,productivity,Freemium,https://obsidian.md/,Local-first Markdown notes with backlinks and a huge plugin ecosystem.
+Shopify,marketing,Paid,https://www.shopify.com/,"E-commerce platform for online stores, POS and checkout."
+Salesforce,marketing,Paid,https://www.salesforce.com/,"Enterprise CRM covering sales, service, marketing and commerce."
+Typeform,marketing,Freemium,https://www.typeform.com/,Conversational forms and surveys with high completion rates.
+Kit,marketing,Freemium,https://kit.com/,"Email marketing for creators, formerly ConvertKit, with automations."
+ActiveCampaign,marketing,Paid,https://www.activecampaign.com/,Email marketing and CRM with deep automation workflows.
+Moz,marketing,Freemium,https://moz.com/,"SEO suite known for Domain Authority, rank tracking and link data."
+Similarweb,marketing,Freemium,https://www.similarweb.com/,Competitive traffic intelligence for websites and apps.
+GetResponse,marketing,Freemium,https://www.getresponse.com/,"Email marketing with landing pages, webinars and automation."

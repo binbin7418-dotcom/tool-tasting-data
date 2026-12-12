@@ -1,0 +1,852 @@
+[
+ {
+  "name": "TranslateMatrix",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://translate.newkwlab.com/",
+  "tagline": "Translate images, text, documents and subtitles into 130+ languages, priced per credit."
+ },
+ {
+  "name": "EmailCheck",
+  "category": "marketing",
+  "pricing": "Freemium",
+  "url": "https://email.newkwlab.com/",
+  "tagline": "Verify and clean email lists, check DMARC and catch disposable addresses before they cost you."
+ },
+ {
+  "name": "Page2MD",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://binbin7418-dotcom.github.io/agent-catalog/spots/page2md.html",
+  "tagline": "Turn any web page into clean Markdown for RAG pipelines, notes and documentation.",
+  "github": {
+   "archived": false,
+   "fetched_at": "2026-12-12T12:41:33Z",
+   "forks": 0,
+   "last_commit": "2026-11-29T14:38:34Z",
+   "license": null,
+   "repo": "binbin7418-dotcom/page2md",
+   "stars": 0,
+   "url": "https://github.com/binbin7418-dotcom/page2md"
+  }
+ },
+ {
+  "name": "Batch Extract",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://sksktools.com/batch-extract/",
+  "tagline": "Extract structured tables from batches of images and screenshots, with invoice de-duplication."
+ },
+ {
+  "name": "SnapDuo",
+  "category": "image",
+  "pricing": "Paid",
+  "url": "https://duo.newkwlab.com/",
+  "tagline": "Put two people into one photo with trending templates — Christmas couples, grids and greeting cards."
+ },
+ {
+  "name": "NewKwLab Tools",
+  "category": "productivity",
+  "pricing": "Free",
+  "url": "https://sksktools.com/",
+  "tagline": "99 free online tools for files, images and text — no sign-up, runs in your browser."
+ },
+ {
+  "name": "Remove.bg",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://www.remove.bg/",
+  "tagline": "Remove image backgrounds automatically in seconds."
+ },
+ {
+  "name": "Photopea",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://www.photopea.com/",
+  "tagline": "A full photo editor that runs in the browser and opens PSD files.",
+  "github": {
+   "archived": false,
+   "fetched_at": "2026-12-12T12:41:35Z",
+   "forks": 336,
+   "last_commit": "2025-06-30T12:19:08Z",
+   "license": null,
+   "repo": "photopea/photopea",
+   "stars": 8558,
+   "url": "https://github.com/photopea/photopea"
+  }
+ },
+ {
+  "name": "Upscayl",
+  "category": "image",
+  "pricing": "Free",
+  "url": "https://upscayl.org/",
+  "tagline": "Free, open-source AI image upscaler for desktop.",
+  "github": {
+   "archived": false,
+   "fetched_at": "2026-12-12T12:41:37Z",
+   "forks": 2902,
+   "last_commit": "2026-03-27T16:33:02Z",
+   "license": "AGPL-3.0",
+   "repo": "upscayl/upscayl",
+   "stars": 54220,
+   "url": "https://github.com/upscayl/upscayl"
+  }
+ },
+ {
+  "name": "Midjourney",
+  "category": "image",
+  "pricing": "Paid",
+  "url": "https://www.midjourney.com/",
+  "tagline": "Generate images from text prompts with a distinctive artistic style."
+ },
+ {
+  "name": "Canva",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://www.canva.com/",
+  "tagline": "Design anything with drag-and-drop templates, now with AI image and text tools built in."
+ },
+ {
+  "name": "DeepL",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://www.deepl.com/",
+  "tagline": "Neural machine translation known for natural-sounding results in European languages."
+ },
+ {
+  "name": "Grammarly",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://www.grammarly.com/",
+  "tagline": "AI writing assistant for grammar, tone and clarity across apps."
+ },
+ {
+  "name": "Perplexity",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://www.perplexity.ai/",
+  "tagline": "AI answer engine that cites its sources."
+ },
+ {
+  "name": "ChatGPT",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://chatgpt.com/",
+  "tagline": "OpenAI's conversational AI for writing, coding, analysis and image work."
+ },
+ {
+  "name": "Claude",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://claude.ai/",
+  "tagline": "Anthropic's AI assistant, strong at long documents and careful reasoning."
+ },
+ {
+  "name": "GitHub Copilot",
+  "category": "developer",
+  "pricing": "Paid",
+  "url": "https://github.com/features/copilot",
+  "tagline": "AI pair programmer that completes code and answers questions inside your editor."
+ },
+ {
+  "name": "Cursor",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://www.cursor.com/",
+  "tagline": "An AI-first code editor built around codebase-aware chat and edits."
+ },
+ {
+  "name": "Replit",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://replit.com/",
+  "tagline": "Build and deploy apps from the browser, with an AI agent that writes the code."
+ },
+ {
+  "name": "Postman",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://www.postman.com/",
+  "tagline": "Design, test and document APIs in one workspace."
+ },
+ {
+  "name": "ElevenLabs",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://elevenlabs.io/",
+  "tagline": "Text-to-speech and voice cloning with unusually natural voices."
+ },
+ {
+  "name": "Descript",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://www.descript.com/",
+  "tagline": "Edit audio and video by editing the transcript."
+ },
+ {
+  "name": "Runway",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://runwayml.com/",
+  "tagline": "AI video generation and editing, from text-to-video to green screen."
+ },
+ {
+  "name": "Kapwing",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://www.kapwing.com/",
+  "tagline": "Online video editor with subtitles, resizing and AI tools for social clips."
+ },
+ {
+  "name": "Notion",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://www.notion.com/",
+  "tagline": "Docs, wikis and projects in one workspace, with AI summaries and Q&A."
+ },
+ {
+  "name": "Zapier",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://zapier.com/",
+  "tagline": "Connect thousands of apps and automate workflows without code."
+ },
+ {
+  "name": "Otter.ai",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://otter.ai/",
+  "tagline": "Automatic meeting notes with speaker-labelled transcripts."
+ },
+ {
+  "name": "Ahrefs",
+  "category": "marketing",
+  "pricing": "Paid",
+  "url": "https://ahrefs.com/",
+  "tagline": "SEO toolkit for backlink analysis, keyword research and site audits."
+ },
+ {
+  "name": "Semrush",
+  "category": "marketing",
+  "pricing": "Paid",
+  "url": "https://www.semrush.com/",
+  "tagline": "All-in-one marketing platform for SEO, ads and content research."
+ },
+ {
+  "name": "Buffer",
+  "category": "marketing",
+  "pricing": "Freemium",
+  "url": "https://buffer.com/",
+  "tagline": "Schedule and analyse social media posts across channels."
+ },
+ {
+  "name": "TinyPNG",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://tinypng.com/",
+  "tagline": "Compress and convert PNG, JPEG, WebP and AVIF images in the browser — up to 20 at a time, no account."
+ },
+ {
+  "name": "Squoosh",
+  "category": "image",
+  "pricing": "Free",
+  "url": "https://squoosh.app/",
+  "tagline": "Google's local image compressor and resizer — one image at a time, files never leave your device.",
+  "github": {
+   "archived": false,
+   "fetched_at": "2026-12-12T12:41:39Z",
+   "forks": 2229,
+   "last_commit": "2024-08-19T07:50:41Z",
+   "license": "Apache-2.0",
+   "repo": "GoogleChromeLabs/squoosh",
+   "stars": 26292,
+   "url": "https://github.com/GoogleChromeLabs/squoosh"
+  }
+ },
+ {
+  "name": "Bulk Resize Photos",
+  "category": "image",
+  "pricing": "Free",
+  "url": "https://bulkresizephotos.com/",
+  "tagline": "Batch-resize photos in the browser with no sign-up and no uploading, per the site's own description."
+ },
+ {
+  "name": "Compressor.io",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://compressor.io/",
+  "tagline": "Compress JPEG, PNG, SVG, GIF and WebP images online, up to 10 MB per file on the free tier."
+ },
+ {
+  "name": "weserv images",
+  "category": "developer",
+  "pricing": "Free",
+  "url": "https://images.weserv.nl/",
+  "tagline": "Free image cache and resize proxy: transform any public image URL with width, height and fit parameters.",
+  "github": {
+   "archived": false,
+   "fetched_at": "2026-12-12T12:41:41Z",
+   "forks": 250,
+   "last_commit": "2026-12-01T10:12:24Z",
+   "license": "BSD-3-Clause",
+   "repo": "weserv/images",
+   "stars": 2879,
+   "url": "https://github.com/weserv/images"
+  }
+ },
+ {
+  "name": "Leonardo AI",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://leonardo.ai/",
+  "tagline": "AI image generation with fine-tuned models and canvas editing."
+ },
+ {
+  "name": "Ideogram",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://ideogram.ai/",
+  "tagline": "AI image generator known for readable text inside images."
+ },
+ {
+  "name": "Adobe Firefly",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://firefly.adobe.com/",
+  "tagline": "Adobe's generative AI for images, vectors and video inside Creative Cloud."
+ },
+ {
+  "name": "ComfyUI",
+  "category": "image",
+  "pricing": "Free",
+  "url": "https://www.comfy.org/",
+  "tagline": "Node-based open-source interface for Stable Diffusion workflows.",
+  "github": {
+   "archived": false,
+   "fetched_at": "2026-12-12T12:41:46Z",
+   "forks": 18128,
+   "last_commit": "2026-12-11T19:36:45Z",
+   "license": "GPL-3.0",
+   "repo": "Comfy-Org/ComfyUI",
+   "stars": 150990,
+   "url": "https://github.com/Comfy-Org/ComfyUI"
+  }
+ },
+ {
+  "name": "DALL-E",
+  "category": "image",
+  "pricing": "Paid",
+  "url": "https://openai.com/dall-e-3/",
+  "tagline": "OpenAI's image model, available inside ChatGPT."
+ },
+ {
+  "name": "Google Gemini",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://gemini.google.com/",
+  "tagline": "Google's AI assistant with deep Workspace and Search integration."
+ },
+ {
+  "name": "Jasper",
+  "category": "text-writing",
+  "pricing": "Paid",
+  "url": "https://www.jasper.ai/",
+  "tagline": "AI marketing copy platform with brand voice controls."
+ },
+ {
+  "name": "QuillBot",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://quillbot.com/",
+  "tagline": "Paraphrasing and grammar tool for rewriting text."
+ },
+ {
+  "name": "Copy.ai",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://www.copy.ai/",
+  "tagline": "AI copywriting and go-to-market workflow automation."
+ },
+ {
+  "name": "Writesonic",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://writesonic.com/",
+  "tagline": "AI writer for articles, ads and landing pages with SEO tools."
+ },
+ {
+  "name": "Windsurf",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://windsurf.com/",
+  "tagline": "AI code editor with agentic flows, by Codeium."
+ },
+ {
+  "name": "Supabase",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://supabase.com/",
+  "tagline": "Open-source Firebase alternative: Postgres, auth and storage.",
+  "github": {
+   "archived": false,
+   "fetched_at": "2026-12-12T12:41:48Z",
+   "forks": 15060,
+   "last_commit": "2026-12-11T21:09:13Z",
+   "license": "Apache-2.0",
+   "repo": "supabase/supabase",
+   "stars": 115916,
+   "url": "https://github.com/supabase/supabase"
+  }
+ },
+ {
+  "name": "Vercel",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://vercel.com/",
+  "tagline": "Frontend cloud for deploying Next.js and web apps."
+ },
+ {
+  "name": "Tabnine",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://www.tabnine.com/",
+  "tagline": "AI code completion with privacy-focused deployment options."
+ },
+ {
+  "name": "CapCut",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://www.capcut.com/",
+  "tagline": "Free video editor from ByteDance, popular for short-form clips."
+ },
+ {
+  "name": "HeyGen",
+  "category": "audio-video",
+  "pricing": "Paid",
+  "url": "https://www.heygen.com/",
+  "tagline": "AI avatar videos with lip-synced dubbing in many languages."
+ },
+ {
+  "name": "Synthesia",
+  "category": "audio-video",
+  "pricing": "Paid",
+  "url": "https://www.synthesia.io/",
+  "tagline": "AI avatar video platform for training and corporate content."
+ },
+ {
+  "name": "Murf",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://murf.ai/",
+  "tagline": "AI voiceover studio with a large stock voice library."
+ },
+ {
+  "name": "ClickUp",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://clickup.com/",
+  "tagline": "All-in-one project management with docs, goals and chat."
+ },
+ {
+  "name": "Todoist",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://todoist.com/",
+  "tagline": "Task manager known for natural-language due dates."
+ },
+ {
+  "name": "Airtable",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://airtable.com/",
+  "tagline": "Spreadsheet-database hybrid for structured team data."
+ },
+ {
+  "name": "n8n",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://n8n.io/",
+  "tagline": "Open-source workflow automation with 400+ integrations.",
+  "github": {
+   "archived": false,
+   "fetched_at": "2026-12-12T12:41:50Z",
+   "forks": 61821,
+   "last_commit": "2026-12-12T02:44:31Z",
+   "license": null,
+   "repo": "n8n-io/n8n",
+   "stars": 213916,
+   "url": "https://github.com/n8n-io/n8n"
+  }
+ },
+ {
+  "name": "Mailchimp",
+  "category": "marketing",
+  "pricing": "Freemium",
+  "url": "https://mailchimp.com/",
+  "tagline": "Email marketing platform with automation and templates."
+ },
+ {
+  "name": "HubSpot",
+  "category": "marketing",
+  "pricing": "Freemium",
+  "url": "https://www.hubspot.com/",
+  "tagline": "CRM platform covering marketing, sales and service hubs."
+ },
+ {
+  "name": "Hootsuite",
+  "category": "marketing",
+  "pricing": "Paid",
+  "url": "https://www.hootsuite.com/",
+  "tagline": "Social media scheduling and analytics for teams."
+ },
+ {
+  "name": "Figma",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://www.figma.com/",
+  "tagline": "Collaborative interface design tool for UI, prototyping and design systems."
+ },
+ {
+  "name": "Photoshop",
+  "category": "image",
+  "pricing": "Paid",
+  "url": "https://www.adobe.com/products/photoshop.html",
+  "tagline": "Adobe's professional photo editing and compositing software."
+ },
+ {
+  "name": "Pixlr",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://pixlr.com/",
+  "tagline": "Browser photo editor with AI tools, no install needed."
+ },
+ {
+  "name": "Freepik",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://www.freepik.com/",
+  "tagline": "Stock vectors, photos, PSDs and AI image generation in one library."
+ },
+ {
+  "name": "Recraft",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://www.recraft.ai/",
+  "tagline": "AI design tool for vector graphics, icons and brand-style illustrations."
+ },
+ {
+  "name": "Picsart",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://picsart.com/",
+  "tagline": "Mobile-first photo and video editor with effects, stickers and AI tools."
+ },
+ {
+  "name": "Stable Diffusion",
+  "category": "image",
+  "pricing": "Free",
+  "url": "https://stability.ai/",
+  "tagline": "Open image generation models you can run locally or via API."
+ },
+ {
+  "name": "Fotor",
+  "category": "image",
+  "pricing": "Freemium",
+  "url": "https://www.fotor.com/",
+  "tagline": "Online photo editor and design maker with AI enhancement tools."
+ },
+ {
+  "name": "Grok",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://grok.com/",
+  "tagline": "xAI's assistant with real-time X data and image generation."
+ },
+ {
+  "name": "Poe",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://poe.com/",
+  "tagline": "One subscription to chat with many AI models, plus custom bots."
+ },
+ {
+  "name": "LanguageTool",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://languagetool.org/",
+  "tagline": "Grammar, spelling and style checker for 30+ languages."
+ },
+ {
+  "name": "DeepSeek",
+  "category": "text-writing",
+  "pricing": "Free",
+  "url": "https://www.deepseek.com/",
+  "tagline": "Chinese AI lab's chat assistant and open-weight reasoning models."
+ },
+ {
+  "name": "Google Translate",
+  "category": "text-writing",
+  "pricing": "Free",
+  "url": "https://translate.google.com/",
+  "tagline": "Google's free translation for text, documents, images and speech."
+ },
+ {
+  "name": "Sudowrite",
+  "category": "text-writing",
+  "pricing": "Paid",
+  "url": "https://www.sudowrite.com/",
+  "tagline": "AI writing partner built for fiction authors and novelists."
+ },
+ {
+  "name": "Rytr",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://rytr.me/",
+  "tagline": "Budget AI writing assistant for ads, blogs and product copy."
+ },
+ {
+  "name": "Wordtune",
+  "category": "text-writing",
+  "pricing": "Freemium",
+  "url": "https://www.wordtune.com/",
+  "tagline": "AI rewriting tool that rephrases sentences in different tones."
+ },
+ {
+  "name": "GitHub",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://github.com/",
+  "tagline": "The largest code hosting platform, with Actions CI and Copilot."
+ },
+ {
+  "name": "GitLab",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://gitlab.com/",
+  "tagline": "DevSecOps platform with repos, CI/CD and security scanning in one."
+ },
+ {
+  "name": "Docker",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://www.docker.com/",
+  "tagline": "Container platform for building, shipping and running applications."
+ },
+ {
+  "name": "Firebase",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://firebase.google.com/",
+  "tagline": "Google's app backend: auth, Firestore database, hosting and analytics."
+ },
+ {
+  "name": "Netlify",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://www.netlify.com/",
+  "tagline": "Deploy static sites and Jamstack apps with Git-based workflows."
+ },
+ {
+  "name": "WordPress",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://wordpress.com/",
+  "tagline": "Hosted WordPress for blogs and websites, plus the open-source CMS."
+ },
+ {
+  "name": "Webflow",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://webflow.com/",
+  "tagline": "Visual website builder that exports clean HTML/CSS, with a built-in CMS."
+ },
+ {
+  "name": "Railway",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://railway.com/",
+  "tagline": "Deploy apps and databases from GitHub with usage-based pricing."
+ },
+ {
+  "name": "MongoDB",
+  "category": "developer",
+  "pricing": "Freemium",
+  "url": "https://www.mongodb.com/",
+  "tagline": "Document database with the Atlas cloud service and free tier."
+ },
+ {
+  "name": "Suno",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://suno.com/",
+  "tagline": "Generate full songs with vocals from a text prompt."
+ },
+ {
+  "name": "VEED",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://www.veed.io/",
+  "tagline": "Browser video editor with auto subtitles and AI cleanup tools."
+ },
+ {
+  "name": "Pictory",
+  "category": "audio-video",
+  "pricing": "Paid",
+  "url": "https://pictory.ai/",
+  "tagline": "Turn scripts and blog posts into narrated videos with stock footage."
+ },
+ {
+  "name": "Udio",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://www.udio.com/",
+  "tagline": "AI music generator known for realistic vocals and production quality."
+ },
+ {
+  "name": "Loom",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://www.loom.com/",
+  "tagline": "Record screen and camera videos to replace meetings and long messages."
+ },
+ {
+  "name": "InVideo",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://invideo.io/",
+  "tagline": "AI video generator that turns prompts into edited videos with voiceover."
+ },
+ {
+  "name": "Riverside",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://riverside.com/",
+  "tagline": "Record remote podcasts and interviews in studio quality, locally captured."
+ },
+ {
+  "name": "StreamYard",
+  "category": "audio-video",
+  "pricing": "Freemium",
+  "url": "https://streamyard.com/",
+  "tagline": "Browser live-streaming studio for guests, overlays and multistreaming."
+ },
+ {
+  "name": "Slack",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://slack.com/",
+  "tagline": "Team messaging with channels, huddles and thousands of integrations."
+ },
+ {
+  "name": "Zoom",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://www.zoom.com/",
+  "tagline": "Video meetings, webinars and team chat used worldwide."
+ },
+ {
+  "name": "Trello",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://trello.com/",
+  "tagline": "Kanban boards with cards, lists and Butler automations."
+ },
+ {
+  "name": "Asana",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://asana.com/",
+  "tagline": "Work management for projects, goals and cross-team workflows."
+ },
+ {
+  "name": "Monday",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://monday.com/",
+  "tagline": "Colorful work OS for projects, CRM and operations boards."
+ },
+ {
+  "name": "Linear",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://linear.app/",
+  "tagline": "Fast, keyboard-first issue tracker built for software teams."
+ },
+ {
+  "name": "Calendly",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://calendly.com/",
+  "tagline": "Scheduling links that let others book meetings without email ping-pong."
+ },
+ {
+  "name": "Evernote",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://evernote.com/",
+  "tagline": "Long-running note-taking app with web clipper and OCR search."
+ },
+ {
+  "name": "Obsidian",
+  "category": "productivity",
+  "pricing": "Freemium",
+  "url": "https://obsidian.md/",
+  "tagline": "Local-first Markdown notes with backlinks and a huge plugin ecosystem."
+ },
+ {
+  "name": "Shopify",
+  "category": "marketing",
+  "pricing": "Paid",
+  "url": "https://www.shopify.com/",
+  "tagline": "E-commerce platform for online stores, POS and checkout."
+ },
+ {
+  "name": "Salesforce",
+  "category": "marketing",
+  "pricing": "Paid",
+  "url": "https://www.salesforce.com/",
+  "tagline": "Enterprise CRM covering sales, service, marketing and commerce."
+ },
+ {
+  "name": "Typeform",
+  "category": "marketing",
+  "pricing": "Freemium",
+  "url": "https://www.typeform.com/",
+  "tagline": "Conversational forms and surveys with high completion rates."
+ },
+ {
+  "name": "Kit",
+  "category": "marketing",
+  "pricing": "Freemium",
+  "url": "https://kit.com/",
+  "tagline": "Email marketing for creators, formerly ConvertKit, with automations."
+ },
+ {
+  "name": "ActiveCampaign",
+  "category": "marketing",
+  "pricing": "Paid",
+  "url": "https://www.activecampaign.com/",
+  "tagline": "Email marketing and CRM with deep automation workflows."
+ },
+ {
+  "name": "Moz",
+  "category": "marketing",
+  "pricing": "Freemium",
+  "url": "https://moz.com/",
+  "tagline": "SEO suite known for Domain Authority, rank tracking and link data."
+ },
+ {
+  "name": "Similarweb",
+  "category": "marketing",
+  "pricing": "Freemium",
+  "url": "https://www.similarweb.com/",
+  "tagline": "Competitive traffic intelligence for websites and apps."
+ },
+ {
+  "name": "GetResponse",
+  "category": "marketing",
+  "pricing": "Freemium",
+  "url": "https://www.getresponse.com/",
+  "tagline": "Email marketing with landing pages, webinars and automation."
+ }
+]
