@@ -1,32 +1,31 @@
 # tool-tasting-data
 
-Factual metadata for 35 software tools, published as a small open dataset for tool tasting / comparison.
+Factual metadata for 35 directory tools, published as a small open dataset.
+
+Source directory: [dir.newkwlab.com](https://dir.newkwlab.com/)
 
 ## Files
 
-- `tools.json` — the dataset in JSON, with dataset metadata and a `tools` array of 35 records.
-- `tools.csv` — the same 35 records in CSV (header row plus 35 data rows).
+- `tools.csv` — 35 directory-tool records in CSV (header row plus 35 data rows).
 - `LICENSE` — CC0 1.0 Universal.
 
 ## Fields
 
 | Field | Meaning |
 | --- | --- |
-| `id` | Sequential identifier, 1–35 |
 | `name` | Tool name |
-| `category` | Tool category |
-| `maintainer` | Maintainer or vendor |
-| `homepage` | Official homepage |
-| `license` | License of the tool itself |
-| `first_release_year` | Year of first release |
+| `category` | Directory category (e.g. `image`, `text-writing`, `developer`, `productivity`, `marketing`, `audio-video`) |
+| `pricing` | Pricing model (`Free`, `Freemium` or `Paid`) |
+| `url` | Tool homepage |
+| `tagline` | Short factual description |
 
 ## Tools (35)
 
-Git, Visual Studio Code, Docker, Kubernetes, Python, Node.js, React, PostgreSQL, MySQL, Redis, SQLite, Linux kernel, Nginx, Apache HTTP Server, Mozilla Firefox, Google Chrome, Blender, GIMP, VLC media player, FFmpeg, OBS Studio, Notion, Figma, Slack, Zoom, Discord, Telegram, Signal, Obsidian, Anki, Zotero, LibreOffice, Audacity, Inkscape, WordPress.
+TranslateMatrix, EmailCheck, Page2MD, Batch Extract, SnapDuo, NewKwLab Tools, Remove.bg, Photopea, Upscayl, Midjourney, Canva, DeepL, Grammarly, Perplexity, ChatGPT, Claude, GitHub Copilot, Cursor, Replit, Postman, ElevenLabs, Descript, Runway, Kapwing, Notion, Zapier, Otter.ai, Ahrefs, Semrush, Buffer, TinyPNG, Squoosh, Bulk Resize Photos, Compressor.io, weserv images.
 
 ## Notes
 
-Records contain factual metadata only (names, categories, maintainers, homepages, licenses and first release years). Licenses and maintainers can change over time; check each tool's official homepage for current terms.
+Records contain factual metadata only (names, categories, pricing models, URLs and short taglines). Pricing and features can change over time; check each tool's official homepage for current terms. Browse the source directory at [dir.newkwlab.com](https://dir.newkwlab.com/).
 
 ## License
 
