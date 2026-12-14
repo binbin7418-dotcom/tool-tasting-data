@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "tool-tasting-data"
+abstract: "Factual metadata for 110 directory tools (tools.json / tools.csv), published under CC0 1.0."
+authors:
+  - name: "binbin7418-dotcom"
+version: 1.0.0
+date-released: 2026-12-15
+license: CC0-1.0
+url: "https://github.com/binbin7418-dotcom/tool-tasting-data"
+repository-code: "https://github.com/binbin7418-dotcom/tool-tasting-data"
